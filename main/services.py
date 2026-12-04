@@ -19,3 +19,5 @@ def create_book(db : Session , data : BookCreate):
 def get_books(db:Session):
     return db.query(Book).all()
 
+def get_book_by_id(db:Session, id : int):
+    return db.query(Book).filter(Book.id == id).first()
